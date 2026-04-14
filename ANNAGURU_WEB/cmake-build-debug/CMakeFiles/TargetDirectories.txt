@@ -1,0 +1,3 @@
+/Users/selvikoilraj/CLionProjects/ANNAGURU_WEB/cmake-build-debug/CMakeFiles/ANNAGURU_WEB.dir
+/Users/selvikoilraj/CLionProjects/ANNAGURU_WEB/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/selvikoilraj/CLionProjects/ANNAGURU_WEB/cmake-build-debug/CMakeFiles/rebuild_cache.dir

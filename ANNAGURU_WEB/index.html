@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Anna Guru 👨‍🍳</title>
+</head>
+
+<body style="text-align:center; font-family:sans-serif;">
+
+<h1>👨‍🍳 Anna Guru</h1>
+<p>Your AI Kitchen Assistant</p>
+
+<!-- TEXT INPUT -->
+<input type="text" id="ingredient" placeholder="Enter ingredient">
+<button onclick="getRecipe()">Get Recipe</button>
+
+<br><br>
+
+<!-- IMAGE INPUT -->
+<input type="file" id="imageInput">
+<button onclick="uploadImage()">Detect Ingredient</button>
+
+<h3 id="result"></h3>
+
+<script>
+    // TEXT BASED RECIPE
+    function getRecipe() {
+        let ing = document.getElementById("ingredient").value.toLowerCase();
+
+        if (ing === "egg") {
+            document.getElementById("result").innerText = "🍳 Omelette";
+        }
+        else if (ing === "rice") {
+            document.getElementById("result").innerText = "🍚 Fried Rice";
+        }
+        else if (ing === "milk") {
+            document.getElementById("result").innerText = "🥛 Milkshake";
+        }
+        else {
+            document.getElementById("result").innerText = "❌ No recipe found";
+        }
+    }
+
+    // IMAGE UPLOAD (UI LEVEL)
+    function uploadImage() {
+        let file = document.getElementById("imageInput").files[0];
+
+        if (!file) {
+            alert("Please select an image!");
+            return;
+        }
+
+        document.getElementById("result").innerText =
+            "📸 Image uploaded: " + file.name + " (AI detection coming next 🔥)";
+    }
+</script>
+
+</body>
+</html>

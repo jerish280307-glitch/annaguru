@@ -1,0 +1,3 @@
+/Users/selvikoilraj/CLionProjects/ANNAGURU_AI/cmake-build-debug/CMakeFiles/ANNAGURU_AI.dir
+/Users/selvikoilraj/CLionProjects/ANNAGURU_AI/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/selvikoilraj/CLionProjects/ANNAGURU_AI/cmake-build-debug/CMakeFiles/rebuild_cache.dir
